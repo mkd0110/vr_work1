@@ -1,11 +1,9 @@
-# サーキット
-車に乗ってサーキットを一周する
-## 操作
-- PC：車をクリック
-- スマホ：車をタップ
-- Quest：VR ボタン → 車にレーザーを当ててトリガー
-## 使った技法
-形・色と質感／画像／クリック／VR 対応／JavaScript
-## 出典
-- images/sky.png：（作者、URL、ライセンスを書く）
+#サーキット
+公開ぺージ：https://mkd0110.github.io/vr_work1/
+操作：pcはクリック/スマホはタップ/Questはボタンを押す
+作者：mkd
+#出典(クレジット)
+| 360° 写真 | meadow_2 | Poly Haven | https://polyhaven.com/a/meadow_2 | CC0 |
+#生成AIの利用
+claudeで車の動作についてのコードの作成、不備や不具合のアドバイスに使用
 
